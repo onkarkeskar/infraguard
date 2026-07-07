@@ -1,0 +1,306 @@
+===========================================================
+InfraGuard Project - Day 3 Learning Notes
+Created By : Onkar Keskar
+Mentor : Sarthi
+===========================================================
+
+Date : 29-06-2026
+
+Today's Goal:
+-------------
+1. Test all remaining PowerShell Collectors.
+2. Verify Agent to Server communication.
+3. Identify report upload issue.
+
+-----------------------------------------------------------
+1) Get-EventErrors
+-----------------------------------------------------------
+
+Command:
+Get-EventErrors
+
+Purpose:
+Reads Windows Event Viewer and collects recent Error events.
+
+Why do we use it?
+IT Administrator can quickly identify system problems without
+opening Event Viewer manually.
+
+Useful Information:
+- System Errors
+- Application Errors
+- Driver Errors
+- Service Failures
+
+Our Result:
+Successfully collected Windows Event Errors.
+
+-----------------------------------------------------------
+2) Get-UsbSnapshot
+-----------------------------------------------------------
+
+Command:
+Get-UsbSnapshot
+
+Purpose:
+Collects all currently connected USB devices.
+
+Information Collected:
+- USB Device Name
+- Vendor ID
+- Product ID
+- Serial Number
+- Status
+
+Why is this useful?
+
+Future Features:
+- USB Monitoring
+- Pen Drive Detection
+- USB Approval System
+- USB Blocking Policy
+
+Our Result:
+USB devices successfully detected.
+
+-----------------------------------------------------------
+3) Invoke-WebRequest
+-----------------------------------------------------------
+
+Command:
+Invoke-WebRequest http://localhost:8443/openapi.json
+
+Purpose:
+Reads API documentation from FastAPI Server.
+
+What did we learn?
+
+Server provides these APIs:
+
+GET    /health
+
+POST   /register
+
+POST   /report
+
+GET    /commands
+
+POST   /ack
+
+Why is this useful?
+
+Instead of guessing API names,
+we can inspect OpenAPI documentation and understand
+how the server works.
+
+-----------------------------------------------------------
+4) Invoke-Agent
+-----------------------------------------------------------
+
+Command:
+.\Invoke-Agent
+
+Purpose:
+Starts InfraGuard Agent.
+
+Agent Workflow:
+
+Load Modules
+
+↓
+
+Collect System Information
+
+↓
+
+Generate Report
+
+↓
+
+Send Report to Server
+
+↓
+
+Check Pending Commands
+
+↓
+
+Finish
+
+-----------------------------------------------------------
+5) Execution Policy Problem
+-----------------------------------------------------------
+
+Problem:
+
+Scripts were blocked because Windows considered them
+downloaded files.
+
+Error:
+
+This script is not digitally signed.
+
+Solution:
+
+Get-ChildItem -Recurse *.ps1 | Unblock-File
+
+Why?
+
+Removes Windows "Downloaded from Internet" block.
+
+This does NOT modify code.
+
+It only allows PowerShell to execute trusted local scripts.
+
+-----------------------------------------------------------
+6) Offline Queue
+-----------------------------------------------------------
+
+Message:
+
+Flushing 1 cached item(s) from offline queue...
+
+Meaning:
+
+If internet/server is unavailable
+
+↓
+
+Agent stores report locally
+
+↓
+
+Next time
+
+↓
+
+Automatically uploads pending reports.
+
+Enterprise feature.
+
+-----------------------------------------------------------
+7) HTTP Status Codes Learned
+-----------------------------------------------------------
+
+404 Not Found
+
+Meaning:
+
+Server is running
+
+BUT
+
+Requested API does not exist.
+
+-----------------------------------------------------------
+
+422 Unprocessable Content
+
+Meaning:
+
+Server received the request
+
+BUT
+
+Request data format is incorrect.
+
+This is NOT a network problem.
+
+It is a validation problem.
+
+-----------------------------------------------------------
+8) Today's Achievement
+-----------------------------------------------------------
+
+Completed Successfully:
+
+✓ Health Metrics
+
+✓ Driver Inventory
+
+✓ Driver Update Detection
+
+✓ Security Status
+
+✓ Connectivity
+
+✓ Event Errors
+
+✓ USB Snapshot
+
+✓ API Discovery
+
+✓ Agent Execution
+
+Remaining:
+
+Fix Report Upload (HTTP 422)
+
+-----------------------------------------------------------
+PowerShell Commands Learned Today
+-----------------------------------------------------------
+
+Get-EventErrors
+
+Purpose:
+Reads Windows Event Errors.
+
+-----------------------------------------------------------
+
+Get-UsbSnapshot
+
+Purpose:
+Reads connected USB devices.
+
+-----------------------------------------------------------
+
+Invoke-WebRequest http://localhost:8443/openapi.json
+
+Purpose:
+Shows all available APIs of the server.
+
+-----------------------------------------------------------
+
+.\Invoke-Agent
+
+Purpose:
+Runs the InfraGuard Agent.
+
+-----------------------------------------------------------
+
+Get-ExecutionPolicy
+
+Purpose:
+Checks current PowerShell execution policy.
+
+-----------------------------------------------------------
+
+Get-ChildItem -Recurse *.ps1 | Unblock-File
+
+Purpose:
+Unblocks all PowerShell scripts.
+
+-----------------------------------------------------------
+Important Learning
+-----------------------------------------------------------
+
+Never panic after seeing an error.
+
+Always ask:
+
+1. Is Server Running?
+
+2. Is Agent Running?
+
+3. Is Network Working?
+
+4. Is API Correct?
+
+5. Is Data Format Correct?
+
+Good Engineers don't guess.
+They investigate first.
+
+===========================================================
+End of Day 3 Notes
+===========================================================

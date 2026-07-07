@@ -1,0 +1,29 @@
+InfraGuard - Day 3 PowerShell Learning Notes
+
+Python –version : Checks Python installation.
+
+cd : Changes current folder.
+
+pip install -r requirements.txt : Installs required Python libraries.
+
+python run_server.py : Starts the FastAPI server.
+
+Invoke-RestMethod http://localhost:8443/health : Verifies server health.
+
+Get-Content .-config.json -Raw | ConvertFrom-Json : Reads agent
+configuration.
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass : Temporarily
+allows scripts in current PowerShell session.
+
+Get-ExecutionPolicy : Shows current execution policy.
+
+Unblock-File .-Agent.ps1 : Removes Windows security block from
+downloaded script.
+
+powershell -ExecutionPolicy Bypass -File .-Agent.ps1 : Starts the
+endpoint agent and enrolls the device.
+
+Concepts: localhost = current PC Port 8443 = server listening port
+PowerShell = Windows automation shell Python = backend language for this
+project.

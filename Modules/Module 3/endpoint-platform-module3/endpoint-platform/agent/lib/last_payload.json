@@ -1,0 +1,1994 @@
+﻿{
+    "reported_at":  "2026-07-04T11:39:47Z",
+    "agent_version":  "1.0.0",
+    "asset":  {
+                  "hostname":  "IT",
+                  "logged_in_user":  "IT\\Admin",
+                  "ip_address":  "192.168.1.66",
+                  "mac_address":  "5C-80-B6-13-F0-5B",
+                  "os_name":  "Microsoft Windows 11 Pro",
+                  "os_build":  "26200",
+                  "os_version":  "10.0.26200",
+                  "domain":  "WORKGROUP",
+                  "manufacturer":  "Dell Inc.",
+                  "model":  "Latitude 5500"
+              },
+    "health":  {
+                   "recorded_at":  "2026-07-04T11:39:48Z",
+                   "cpu_percent":  21,
+                   "ram_percent":  85.8,
+                   "ram_total_gb":  7.82,
+                   "ram_used_gb":  6.71,
+                   "uptime_seconds":  455313
+               },
+    "disks":  [
+                  {
+                      "recorded_at":  "2026-07-04T11:39:47Z",
+                      "drive_letter":  "C:",
+                      "total_gb":  237.37,
+                      "free_gb":  10.49,
+                      "used_percent":  95.6,
+                      "smart_status":  "Healthy"
+                  }
+              ],
+    "event_errors":  [
+                         {
+                             "log":  "System",
+                             "level":  "Error",
+                             "event_id":  4321,
+                             "provider":  "NetBT",
+                             "time_created":  "2026-07-04T05:41:51Z",
+                             "message":  "The name \"IT :20\" could not be registered on the interface with IP address 192.168.1.66. The computer with the IP address 192.168.1.162 did not allow the name to be claimed by this computer."
+                         },
+                         {
+                             "log":  "System",
+                             "level":  "Error",
+                             "event_id":  4321,
+                             "provider":  "NetBT",
+                             "time_created":  "2026-07-04T05:41:51Z",
+                             "message":  "The name \"IT :0\" could not be registered on the interface with IP address 192.168.1.66. The computer with the IP address 192.168.1.162 did not allow the name to be claimed by this computer."
+                         },
+                         {
+                             "log":  "System",
+                             "level":  "Error",
+                             "event_id":  10317,
+                             "provider":  "Microsoft-Windows-NDIS",
+                             "time_created":  "2026-07-04T05:41:48Z",
+                             "message":  "Miniport Microsoft Wi-Fi Direct Virtual Adapter #4, {bb310c0e-e8a8-474f-91d9-58f507fa5fef}, had event Fatal error: The miniport has failed a power transition to operational power"
+                         },
+                         {
+                             "log":  "System",
+                             "level":  "Error",
+                             "event_id":  10317,
+                             "provider":  "Microsoft-Windows-NDIS",
+                             "time_created":  "2026-07-03T17:15:16Z",
+                             "message":  "Miniport Microsoft Wi-Fi Direct Virtual Adapter #4, {bb310c0e-e8a8-474f-91d9-58f507fa5fef}, had event Fatal error: The miniport has failed a power transition to operational power"
+                         },
+                         {
+                             "log":  "System",
+                             "level":  "Error",
+                             "event_id":  10317,
+                             "provider":  "Microsoft-Windows-NDIS",
+                             "time_created":  "2026-07-03T11:45:08Z",
+                             "message":  "Miniport Microsoft Wi-Fi Direct Virtual Adapter #4, {bb310c0e-e8a8-474f-91d9-58f507fa5fef}, had event Fatal error: The miniport has failed a power transition to operational power"
+                         }
+                     ],
+    "connectivity":  {
+                         "recorded_at":  "2026-07-04T11:39:49Z",
+                         "gateway":  "192.168.1.202",
+                         "gateway_ok":  true,
+                         "dns_ok":  true,
+                         "internet_ok":  true
+                     },
+    "security":  {
+                     "recorded_at":  "2026-07-04T11:39:49Z",
+                     "defender_enabled":  true,
+                     "realtime_protection":  true,
+                     "av_product":  "Windows Defender",
+                     "definitions_up_to_date":  true,
+                     "last_scan_time":  "2026-06-29T06:36:10Z",
+                     "last_scan_result":  "clean",
+                     "threats_found":  0
+                 },
+    "updates":  {
+                    "recorded_at":  "2026-07-04T11:40:14Z",
+                    "pending_count":  14,
+                    "failed_count":  1,
+                    "last_check_time":  "2026-07-04T02:18:12Z",
+                    "compliance_status":  "non_compliant"
+                },
+    "drivers":  [
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (Network Monitor)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netrasa.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (IPv6)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netrasa.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (IP)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netrasa.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (PPPOE)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netrasa.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (PPTP)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netrasa.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (L2TP)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netrasa.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (IKEv2)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netavpna.inf"
+                    },
+                    {
+                        "device_name":  "WAN Miniport (SSTP)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netsstpa.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Local Print Queue",
+                        "device_class":  "PRINTQUEUE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "printqueue.inf"
+                    },
+                    {
+                        "device_name":  "Canon GX4000 series",
+                        "device_class":  "PRINTER",
+                        "provider":  "Canon",
+                        "driver_version":  "4.15.2.70",
+                        "driver_date":  "2022-08-09",
+                        "inf_name":  "oem18.inf"
+                    },
+                    {
+                        "device_name":  "Canon GX4000 series",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Canon GX4000 series",
+                        "device_class":  "IMAGE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "escl.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Voice Clarity",
+                        "device_class":  "AUDIOPROCESSINGOBJECT",
+                        "provider":  "Microsoft Corporation",
+                        "driver_version":  "1.0.3.56670",
+                        "driver_date":  "2026-05-04",
+                        "inf_name":  "oem123.inf"
+                    },
+                    {
+                        "device_name":  "Computer Device",
+                        "device_class":  "COMPUTER",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "compdev.inf"
+                    },
+                    {
+                        "device_name":  "Audio Endpoint",
+                        "device_class":  "AUDIOENDPOINT",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "audioendpoint.inf"
+                    },
+                    {
+                        "device_name":  "Audio Endpoint",
+                        "device_class":  "AUDIOENDPOINT",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "audioendpoint.inf"
+                    },
+                    {
+                        "device_name":  "Virtual Audio Cable",
+                        "device_class":  "MEDIA",
+                        "provider":  "Eugene Muzychenko",
+                        "driver_version":  "4.70.0.13049",
+                        "driver_date":  "2023-03-02",
+                        "inf_name":  "oem11.inf"
+                    },
+                    {
+                        "device_name":  "Remote Desktop Device Redirector Bus",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "rdpbus.inf"
+                    },
+                    {
+                        "device_name":  "MS Idd Device",
+                        "device_class":  "DISPLAY",
+                        "provider":  "MS",
+                        "driver_version":  "11.33.54.338",
+                        "driver_date":  "2019-10-16",
+                        "inf_name":  "oem163.inf"
+                    },
+                    {
+                        "device_name":  "MS Idd Device",
+                        "device_class":  "DISPLAY",
+                        "provider":  "MS",
+                        "driver_version":  "11.26.5.401",
+                        "driver_date":  "2019-10-16",
+                        "inf_name":  "oem162.inf"
+                    },
+                    {
+                        "device_name":  "MS Idd Device",
+                        "device_class":  "DISPLAY",
+                        "provider":  "MS",
+                        "driver_version":  "11.11.58.136",
+                        "driver_date":  "2019-10-16",
+                        "inf_name":  "oem161.inf"
+                    },
+                    {
+                        "device_name":  "MS IndirectDisplayBus Device",
+                        "device_class":  "SYSTEM",
+                        "provider":  "MS",
+                        "driver_version":  "11.48.12.282",
+                        "driver_date":  "2019-10-16",
+                        "inf_name":  "oem160.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Streaming Service Proxy",
+                        "device_class":  "MEDIA",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "ksfilter.inf"
+                    },
+                    {
+                        "device_name":  "Plug and Play Software Device Enumerator",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.4202",
+                        "driver_date":  "2025-05-23",
+                        "inf_name":  "swenum.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft System Management BIOS Driver",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "mssmbios.inf"
+                    },
+                    {
+                        "device_name":  "NDIS Virtual Network Adapter Enumerator",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "ndisvirtualbus.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Hyper-V Virtual Disk Server",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wstorvsp.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Basic Render Driver",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "basicrender.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Hyper-V PCI Server",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wvpcivsp.inf"
+                    },
+                    {
+                        "device_name":  "System Firmware",
+                        "device_class":  "FIRMWARE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.4768",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_firmware.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft UEFI-Compliant System",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "uefi.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Dynamic Tuning Manager",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel",
+                        "driver_version":  "8.7.10802.26924",
+                        "driver_date":  "2022-04-11",
+                        "inf_name":  "oem44.inf"
+                    },
+                    {
+                        "device_name":  "UCM-UCSI ACPI Device",
+                        "device_class":  "UCM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "ucmucsiacpiclient.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "ACPI Thermal Zone",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "HID-compliant system controller",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "input.inf"
+                    },
+                    {
+                        "device_name":  "HID-compliant consumer control device",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "hidserv.inf"
+                    },
+                    {
+                        "device_name":  "HID Keyboard Device",
+                        "device_class":  "KEYBOARD",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "keyboard.inf"
+                    },
+                    {
+                        "device_name":  "Converted Portable Device Control device",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.4484",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "buttonconverter.inf"
+                    },
+                    {
+                        "device_name":  "Portable Device Control device",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.4484",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "buttonconverter.inf"
+                    },
+                    {
+                        "device_name":  "HID-compliant wireless radio controls",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "input.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) HID Event Filter",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Intel(R) Corporation",
+                        "driver_version":  "2.2.2.9",
+                        "driver_date":  "2024-02-01",
+                        "inf_name":  "oem39.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft ACPI-Compliant Control Method Battery",
+                        "device_class":  "BATTERY",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8655",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "cmbatt.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft AC Adapter",
+                        "device_class":  "BATTERY",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8655",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "cmbatt.inf"
+                    },
+                    {
+                        "device_name":  "ACPI Sleep Button",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "ACPI Lid",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Windows Management Interface for ACPI",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wmiacpi.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Windows Management Interface for ACPI",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wmiacpi.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Windows Management Interface for ACPI",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wmiacpi.inf"
+                    },
+                    {
+                        "device_name":  "Trusted Platform Module 2.0",
+                        "device_class":  "SECURITYDEVICES",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "tpm.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Power Engine Plug-in",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "intelpep.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Windows Management Interface for ACPI",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wmiacpi.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Windows Management Interface for ACPI",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wmiacpi.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Windows Management Interface for ACPI",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wmiacpi.inf"
+                    },
+                    {
+                        "device_name":  "ACPI Processor Aggregator",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "acpipagr.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "Intel Processor",
+                        "device_class":  "PROCESSOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2009-04-21",
+                        "inf_name":  "cpu.inf"
+                    },
+                    {
+                        "device_name":  "STMicroelectronics 3-Axis Digital Accelerometer",
+                        "device_class":  "SYSTEM",
+                        "provider":  "STMicroelectronics",
+                        "driver_version":  "2.2.7.3",
+                        "driver_date":  "2020-08-28",
+                        "inf_name":  "oem50.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Serial IO GPIO Host Controller - INT34BB",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "30.100.1915.1",
+                        "driver_date":  "2019-04-08",
+                        "inf_name":  "oem128.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Ethernet Connection (6) I219-V",
+                        "device_class":  "NET",
+                        "provider":  "Intel",
+                        "driver_version":  "12.19.2.66",
+                        "driver_date":  "2025-10-29",
+                        "inf_name":  "oem100.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) SPI (flash) Controller - 9DA4",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.15.7",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem111.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) SMBus - 9DA3",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.15.7",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem111.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Display Audio",
+                        "device_class":  "MEDIA",
+                        "provider":  "Intel(R) Corporation",
+                        "driver_version":  "10.27.0.14",
+                        "driver_date":  "2024-04-29",
+                        "inf_name":  "oem61.inf"
+                    },
+                    {
+                        "device_name":  "Audio Endpoint",
+                        "device_class":  "AUDIOENDPOINT",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "audioendpoint.inf"
+                    },
+                    {
+                        "device_name":  "Audio Endpoint",
+                        "device_class":  "AUDIOENDPOINT",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "audioendpoint.inf"
+                    },
+                    {
+                        "device_name":  "Realtek Audio Universal Service",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Realtek",
+                        "driver_version":  "1.0.660.0",
+                        "driver_date":  "2023-10-24",
+                        "inf_name":  "oem122.inf"
+                    },
+                    {
+                        "device_name":  "Realtek Asio Component",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Realtek",
+                        "driver_version":  "1.0.0.8",
+                        "driver_date":  "2021-03-24",
+                        "inf_name":  "oem157.inf"
+                    },
+                    {
+                        "device_name":  "Realtek Audio Effects Component",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Realtek",
+                        "driver_version":  "11.0.6000.954",
+                        "driver_date":  "2021-08-24",
+                        "inf_name":  "oem155.inf"
+                    },
+                    {
+                        "device_name":  "Waves APO",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Waves",
+                        "driver_version":  "5.2.0.1078",
+                        "driver_date":  "2021-01-27",
+                        "inf_name":  "oem158.inf"
+                    },
+                    {
+                        "device_name":  "Realtek Audio",
+                        "device_class":  "MEDIA",
+                        "provider":  "Realtek Semiconductor Corp.",
+                        "driver_version":  "6.0.9228.1",
+                        "driver_date":  "2021-08-24",
+                        "inf_name":  "oem154.inf"
+                    },
+                    {
+                        "device_name":  "Detection Verification",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel(R) Corporation",
+                        "driver_version":  "1.0.1236.0",
+                        "driver_date":  "2019-12-05",
+                        "inf_name":  "oem150.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Smart Sound Technology (Intel(R) SST) OED",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel(R) Corporation",
+                        "driver_version":  "10.23.3349.218",
+                        "driver_date":  "2020-03-10",
+                        "inf_name":  "oem115.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Smart Sound Technology (Intel(R) SST) Audio Controller",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel(R) Corporation",
+                        "driver_version":  "10.23.0.3349",
+                        "driver_date":  "2019-12-12",
+                        "inf_name":  "oem145.inf"
+                    },
+                    {
+                        "device_name":  "Standard PS/2 Keyboard",
+                        "device_class":  "KEYBOARD",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "keyboard.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Dynamic Tuning Generic Participant",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel",
+                        "driver_version":  "8.7.10802.26924",
+                        "driver_date":  "2022-04-11",
+                        "inf_name":  "oem44.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Dynamic Tuning Generic Participant",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel",
+                        "driver_version":  "8.7.10802.26924",
+                        "driver_date":  "2022-04-11",
+                        "inf_name":  "oem44.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Dynamic Tuning Generic Participant",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel",
+                        "driver_version":  "8.7.10802.26924",
+                        "driver_date":  "2022-04-11",
+                        "inf_name":  "oem44.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft ACPI-Compliant Embedded Controller",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "System timer",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "System CMOS/real time clock",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Motherboard resources",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Programmable interrupt controller",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "High precision event timer",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "I/O LPC Controller - 9D84 for Intel(R) 300 Series Chipset Family On-Package Platform Controller Hub",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.15.7",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem111.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Generic software device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swdevice.inf"
+                    },
+                    {
+                        "device_name":  "Uicc Iso Device",
+                        "device_class":  "SOFTWAREDEVICE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "uicciso.inf"
+                    },
+                    {
+                        "device_name":  "FWUpdateDriver Device",
+                        "device_class":  "FIRMWARE",
+                        "provider":  "Fibocom Wireless Inc.",
+                        "driver_version":  "18500.5006.51.3",
+                        "driver_date":  "2021-09-27",
+                        "inf_name":  "oem133.inf"
+                    },
+                    {
+                        "device_name":  "Generic Mobile Broadband Adapter",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2026-05-16",
+                        "inf_name":  "netwmbclass.inf"
+                    },
+                    {
+                        "device_name":  "USB Composite Device",
+                        "device_class":  "USB",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "usb.inf"
+                    },
+                    {
+                        "device_name":  "DW5820e Location Sensor",
+                        "device_class":  "SENSOR",
+                        "provider":  "Fibocom Wireless Inc.",
+                        "driver_version":  "6.19041.2015.7",
+                        "driver_date":  "2021-10-07",
+                        "inf_name":  "oem120.inf"
+                    },
+                    {
+                        "device_name":  "USB Composite Device",
+                        "device_class":  "USB",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "usb.inf"
+                    },
+                    {
+                        "device_name":  "ModemControl Device",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel",
+                        "driver_version":  "0.9.4.586",
+                        "driver_date":  "2021-09-16",
+                        "inf_name":  "oem119.inf"
+                    },
+                    {
+                        "device_name":  "USB Serial Device",
+                        "device_class":  "PORTS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "usbser.inf"
+                    },
+                    {
+                        "device_name":  "USB Serial Device",
+                        "device_class":  "PORTS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "usbser.inf"
+                    },
+                    {
+                        "device_name":  "USB Composite Device",
+                        "device_class":  "USB",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "usb.inf"
+                    },
+                    {
+                        "device_name":  "USB Root Hub (USB 3.0)",
+                        "device_class":  "USB",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2026-05-16",
+                        "inf_name":  "usbhub3.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) XMM7360-P WWAN",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Fibocom Wireless Inc.",
+                        "driver_version":  "0.9.4.586",
+                        "driver_date":  "2021-09-16",
+                        "inf_name":  "oem114.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) PCI Express Root Port #12 - 9DB3",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.15.7",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem111.inf"
+                    },
+                    {
+                        "device_name":  "Realtek PCIE CardReader",
+                        "device_class":  "MTD",
+                        "provider":  "Realtek Semiconductor Corp.",
+                        "driver_version":  "10.0.26200.21387",
+                        "driver_date":  "2025-12-27",
+                        "inf_name":  "oem144.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) PCI Express Root Port #8 - 9DBF",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.15.7",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem111.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Serial IO I2C Host Controller - 9DC5",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "30.100.1929.1",
+                        "driver_date":  "2019-07-15",
+                        "inf_name":  "ialpss2i_i2c_cnl.inf"
+                    },
+                    {
+                        "device_name":  "Generic software component",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "c_swcomponent.inf"
+                    },
+                    {
+                        "device_name":  "Disk drive",
+                        "device_class":  "DISKDRIVE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "disk.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Chipset SATA/PCIe RST Premium Controller",
+                        "device_class":  "SCSIADAPTER",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "17.9.6.1019",
+                        "driver_date":  "2021-02-02",
+                        "inf_name":  "oem132.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Management and Security Application Local Management",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel",
+                        "driver_version":  "2538.8.9.0",
+                        "driver_date":  "2025-09-14",
+                        "inf_name":  "oem135.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) iCLS Client",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel",
+                        "driver_version":  "1.79.88.0",
+                        "driver_date":  "2025-10-03",
+                        "inf_name":  "oem141.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Dynamic Application Loader Host Interface",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel",
+                        "driver_version":  "1.46.2024.221",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "oem134.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Management Engine WMI Provider",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel",
+                        "driver_version":  "2522.8.2.0",
+                        "driver_date":  "2025-05-27",
+                        "inf_name":  "oem125.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) iCLS Client",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel",
+                        "driver_version":  "1.79.88.0",
+                        "driver_date":  "2025-10-03",
+                        "inf_name":  "oem141.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Dynamic Application Loader Host Interface",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel",
+                        "driver_version":  "1.46.2024.221",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "oem134.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Management Engine Interface #1",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel",
+                        "driver_version":  "2540.8.7.0",
+                        "driver_date":  "2025-09-28",
+                        "inf_name":  "oem138.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Input Configuration Device",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "mtconfig.inf"
+                    },
+                    {
+                        "device_name":  "HID-compliant vendor-defined device",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "input.inf"
+                    },
+                    {
+                        "device_name":  "HID Keyboard Device",
+                        "device_class":  "KEYBOARD",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "keyboard.inf"
+                    },
+                    {
+                        "device_name":  "HID-compliant mouse",
+                        "device_class":  "MOUSE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "msmouse.inf"
+                    },
+                    {
+                        "device_name":  "AlpsAlpine Virtual HID Device",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "AlpsAlpine",
+                        "driver_version":  "10.0.0.126",
+                        "driver_date":  "2019-01-22",
+                        "inf_name":  "oem1.inf"
+                    },
+                    {
+                        "device_name":  "Dell Touchpad",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Alps",
+                        "driver_version":  "10.3201.101.307",
+                        "driver_date":  "2018-12-17",
+                        "inf_name":  "oem117.inf"
+                    },
+                    {
+                        "device_name":  "HID-compliant touch pad",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "input.inf"
+                    },
+                    {
+                        "device_name":  "HID-compliant mouse",
+                        "device_class":  "MOUSE",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "msmouse.inf"
+                    },
+                    {
+                        "device_name":  "I2C HID Device",
+                        "device_class":  "HIDCLASS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "hidi2c.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Serial IO I2C Host Controller - 9DE9",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "30.100.1929.1",
+                        "driver_date":  "2019-07-15",
+                        "inf_name":  "ialpss2i_i2c_cnl.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Serial IO I2C Host Controller - 9DE8",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "30.100.1929.1",
+                        "driver_date":  "2019-07-15",
+                        "inf_name":  "ialpss2i_i2c_cnl.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Wi-Fi Direct Virtual Adapter",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netvwifimp.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Wi-Fi Direct Virtual Adapter",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "netvwifimp.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Wireless Manageability",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel",
+                        "driver_version":  "2543.98.178.0",
+                        "driver_date":  "2025-10-20",
+                        "inf_name":  "oem118.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Wireless-AC 9560 160MHz",
+                        "device_class":  "NET",
+                        "provider":  "Intel",
+                        "driver_version":  "24.20.0.4",
+                        "driver_date":  "2026-01-06",
+                        "inf_name":  "oem142.inf"
+                    },
+                    {
+                        "device_name":  "PCI standard RAM Controller",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "machine.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Bluetooth LE Enumerator",
+                        "device_class":  "BLUETOOTH",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bthleenum.inf"
+                    },
+                    {
+                        "device_name":  "Bluetooth Device (Personal Area Network)",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8655",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bthpan.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Bluetooth Hands-Free Audio device",
+                        "device_class":  "MEDIA",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2026-05-16",
+                        "inf_name":  "microsoft_bluetooth_hfp.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Bluetooth Hands-Free Profile AudioGateway role",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "microsoft_bluetooth_hfp_ag.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Bluetooth Avrcp Transport Driver",
+                        "device_class":  "BLUETOOTH",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2026-05-16",
+                        "inf_name":  "microsoft_bluetooth_avrcptransport.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Bluetooth Avrcp Transport Driver",
+                        "device_class":  "BLUETOOTH",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2026-05-16",
+                        "inf_name":  "microsoft_bluetooth_avrcptransport.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Bluetooth A2dp Source",
+                        "device_class":  "MEDIA",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2024-03-31",
+                        "inf_name":  "microsoft_bluetooth_a2dp_src.inf"
+                    },
+                    {
+                        "device_name":  "Bluetooth Device",
+                        "device_class":  "BLUETOOTH",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8655",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bth.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Bluetooth Enumerator",
+                        "device_class":  "BLUETOOTH",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8655",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bth.inf"
+                    },
+                    {
+                        "device_name":  "Standard Serial over Bluetooth link",
+                        "device_class":  "PORTS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.2161",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bthspp.inf"
+                    },
+                    {
+                        "device_name":  "Standard Serial over Bluetooth link",
+                        "device_class":  "PORTS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.2161",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bthspp.inf"
+                    },
+                    {
+                        "device_name":  "Standard Serial over Bluetooth link",
+                        "device_class":  "PORTS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.2161",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bthspp.inf"
+                    },
+                    {
+                        "device_name":  "Standard Serial over Bluetooth link",
+                        "device_class":  "PORTS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.2161",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bthspp.inf"
+                    },
+                    {
+                        "device_name":  "Standard Serial over Bluetooth link",
+                        "device_class":  "PORTS",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.2161",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "bthspp.inf"
+                    },
+                    {
+                        "device_name":  "Bluetooth Device (RFCOMM Protocol TDI)",
+                        "device_class":  "BLUETOOTH",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "tdibth.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Wireless Bluetooth(R)",
+                        "device_class":  "BLUETOOTH",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "24.20.0.3",
+                        "driver_date":  "2025-12-18",
+                        "inf_name":  "oem143.inf"
+                    },
+                    {
+                        "device_name":  "USB Video Device",
+                        "device_class":  "CAMERA",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "usbvideo.inf"
+                    },
+                    {
+                        "device_name":  "USB Composite Device",
+                        "device_class":  "USB",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "usb.inf"
+                    },
+                    {
+                        "device_name":  "USB Root Hub (USB 3.0)",
+                        "device_class":  "USB",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2026-05-16",
+                        "inf_name":  "usbhub3.inf"
+                    },
+                    {
+                        "device_name":  "USB xHCI Compliant Host Controller",
+                        "device_class":  "USB",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2026-05-16",
+                        "inf_name":  "usbxhci.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Thermal Subsystem - 9DF9",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.15.7",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem116.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Gaussian Mixture Model - 1911",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.7.4",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem105.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Dynamic Tuning Processor Participant",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Intel",
+                        "driver_version":  "8.7.10802.26924",
+                        "driver_date":  "2022-04-11",
+                        "inf_name":  "oem68.inf"
+                    },
+                    {
+                        "device_name":  "Generic PnP Monitor",
+                        "device_class":  "MONITOR",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "monitor.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Graphics Command Center",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "31.0.101.2134",
+                        "driver_date":  "2024-11-20",
+                        "inf_name":  "oem33.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Graphics Control Panel",
+                        "device_class":  "SOFTWARECOMPONENT",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "31.0.101.2134",
+                        "driver_date":  "2024-11-20",
+                        "inf_name":  "oem48.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) UHD Graphics 620",
+                        "device_class":  "DISPLAY",
+                        "provider":  "Intel Corporation",
+                        "driver_version":  "31.0.101.2134",
+                        "driver_date":  "2024-11-20",
+                        "inf_name":  "oem25.inf"
+                    },
+                    {
+                        "device_name":  "Intel(R) Host Bridge/DRAM Registers - 3E34",
+                        "device_class":  "SYSTEM",
+                        "provider":  "INTEL",
+                        "driver_version":  "10.1.14.8",
+                        "driver_date":  "1968-07-18",
+                        "inf_name":  "oem130.inf"
+                    },
+                    {
+                        "device_name":  "PCI Express Root Complex",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "pci.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft ACPI-Compliant System",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "acpi.inf"
+                    },
+                    {
+                        "device_name":  "ACPI x64-based PC",
+                        "device_class":  "COMPUTER",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "hal.inf"
+                    },
+                    {
+                        "device_name":  "Charge Arbitration Driver",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "ChargeArbitration.inf"
+                    },
+                    {
+                        "device_name":  "UMBus Root Bus Enumerator",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "umbus.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Kernel Debug Network Adapter",
+                        "device_class":  "NET",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "kdnic.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Storage Spaces Controller",
+                        "device_class":  "SCSIADAPTER",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "spaceport.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft VHD Loopback Controller",
+                        "device_class":  "SCSIADAPTER",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8655",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "vhdmp.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Virtual Drive Enumerator",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1591",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "vdrvroot.inf"
+                    },
+                    {
+                        "device_name":  "Composite Bus Enumerator",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.1150",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "compositebus.inf"
+                    },
+                    {
+                        "device_name":  "Microsoft Hyper-V Virtualization Infrastructure Driver",
+                        "device_class":  "SYSTEM",
+                        "provider":  "Microsoft",
+                        "driver_version":  "10.0.26100.8521",
+                        "driver_date":  "2006-06-21",
+                        "inf_name":  "wvid.inf"
+                    }
+                ],
+    "driver_updates":  [
+                           {
+                               "title":  "INTEL - System - 10/3/2016 12:00:00 AM - 10.1.1.38",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "INTEL",
+                               "driver_model":  "Mobile 6th/7th Generation Intel(R) Processor Family I/O SMBUS - 9D23",
+                               "driver_ver_date":  "2016-10-03",
+                               "update_id":  "265bd7ab-92cc-4d11-a779-56c8a08489eb",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "INTEL - System - 1/1/1970 12:00:00 AM - 10.1.1.42",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "INTEL",
+                               "driver_model":  "Intel(R) Xeon(R) E3 - 1200 v6/7th Gen Intel(R) Core(TM) Host Bridge/DRAM Registers - 5914",
+                               "driver_ver_date":  "1970-01-01",
+                               "update_id":  "9756fe5e-b501-42d7-abf0-31816022c247",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Intel - Other hardware - Mobile 6th/7th Generation Intel(R) Processor Family I/O PMC - 9D21",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Intel",
+                               "driver_model":  "Mobile 6th/7th Generation Intel(R) Processor Family I/O PMC - 9D21",
+                               "driver_ver_date":  "2016-10-03",
+                               "update_id":  "7246e7c0-f6bb-4e11-b5f2-41a8a4c7f487",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "INTEL - System - 1/1/1970 12:00:00 AM - 10.1.1.42",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "INTEL",
+                               "driver_model":  "Mobile 6th/7th Generation Intel(R) Processor Family I/O Thermal subsystem - 9D31",
+                               "driver_ver_date":  "1970-01-01",
+                               "update_id":  "e06b9664-7a8f-4559-894e-27c5e95b36f7",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Intel - Other hardware - Mobile 7th Generation Intel(R) Processor Family I/O LPC Controller (U with iHDCP2.2 Premium) - 9D4E",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Intel",
+                               "driver_model":  "Mobile 7th Generation Intel(R) Processor Family I/O LPC Controller (U with iHDCP2.2 Premium) - 9D4E",
+                               "driver_ver_date":  "2016-10-03",
+                               "update_id":  "a71f906a-f949-4f6c-8f7e-4a20f9fdef2e",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "INTEL - System - 10/3/2016 12:00:00 AM - 10.1.1.38",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "INTEL",
+                               "driver_model":  "Mobile 6th/7th Generation Intel(R) Processor Family I/O PCI Express Root Port #1 - 9D10",
+                               "driver_ver_date":  "2016-10-03",
+                               "update_id":  "c8bc63bf-1bc6-473d-8e22-10630d33b049",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Alps - HIDClass - 10.3201.101.312",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Alps Electric",
+                               "driver_model":  "Dell Touchpad",
+                               "driver_ver_date":  "2019-10-15",
+                               "update_id":  "297dcced-d101-4371-bd6f-8bc240ea4488",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Intel Corporation - System - 30.100.2020.7",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Intel Corporation",
+                               "driver_model":  "Intel(R) Serial IO GPIO Host Controller - INT34BB",
+                               "driver_ver_date":  "2020-05-12",
+                               "update_id":  "f89fbf4a-b939-4450-becc-7e2e1d3226da",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Intel Corporation - System - 30.100.2020.7",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Intel Corporation",
+                               "driver_model":  "Intel(R) Serial IO I2C Host Controller - 9DC5",
+                               "driver_ver_date":  "2020-05-12",
+                               "update_id":  "73961567-cbb2-4c56-a253-f2b04e0e47ae",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Intel Corporation - System - 30.100.1943.2",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Intel Corporation",
+                               "driver_model":  "Intel(R) Serial IO I2C Host Controller - 9D60",
+                               "driver_ver_date":  "2019-10-22",
+                               "update_id":  "ca157e9f-3d1e-4cc7-a9e7-53e973dddeaf",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Dell, Inc. Driver Update (0.1.43.1)",
+                               "driver_class":  "Firmware",
+                               "driver_manufacturer":  "Dell, Inc.",
+                               "driver_model":  "System Firmware 0.1.43.1",
+                               "driver_ver_date":  "2025-12-10",
+                               "update_id":  "4d043987-6f45-4e15-aa9b-8a831ccbbc39",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Intel(R) Corporation HIDClass Driver Update (2.2.2.18)",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Intel(R) Corporation",
+                               "driver_model":  "Intel(R) HID Event Filter",
+                               "driver_ver_date":  "2025-11-19",
+                               "update_id":  "abbd7b98-dc60-44f2-a801-b8b5b0771036",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           },
+                           {
+                               "title":  "Microsoft Corporation AudioProcessingObject Driver Update (1.0.4.7057)",
+                               "driver_class":  "OtherHardware",
+                               "driver_manufacturer":  "Microsoft Corporation",
+                               "driver_model":  "Voice Clarity",
+                               "driver_ver_date":  "2026-06-16",
+                               "update_id":  "740c4b6c-bcfa-4f97-ae49-7bcc6933e696",
+                               "workflow_state":  "check",
+                               "requires_approval":  true
+                           }
+                       ],
+    "usb_snapshot":  [
+                         {
+                             "usb_device_name":  "USB Composite Device",
+                             "manufacturer":  "(Standard USB Host Controller)",
+                             "vendor_id":  "0BDA",
+                             "product_id":  "565C",
+                             "serial_number":  "200901010001",
+                             "instance_id":  "USB\\VID_0BDA\u0026PID_565C\\200901010001",
+                             "status":  "OK"
+                         },
+                         {
+                             "usb_device_name":  "USB Root Hub (USB 3.0)",
+                             "manufacturer":  "(Standard USB HUBs)",
+                             "vendor_id":  null,
+                             "product_id":  null,
+                             "serial_number":  "5\u002656AA168\u00260",
+                             "instance_id":  "USB\\ROOT_HUB30\\5\u002656AA168\u00260\u00260",
+                             "status":  "OK"
+                         },
+                         {
+                             "usb_device_name":  "USB Composite Device",
+                             "manufacturer":  "(Standard USB Host Controller)",
+                             "vendor_id":  "8087",
+                             "product_id":  "0ACA",
+                             "serial_number":  "05022016",
+                             "instance_id":  "USB\\VID_8087\u0026PID_0ACA\\05022016",
+                             "status":  "OK"
+                         },
+                         {
+                             "usb_device_name":  "USB Root Hub (USB 3.0)",
+                             "manufacturer":  "(Standard USB HUBs)",
+                             "vendor_id":  null,
+                             "product_id":  null,
+                             "serial_number":  "4\u00261662759A\u00260",
+                             "instance_id":  "USB\\ROOT_HUB30\\4\u00261662759A\u00260\u00260",
+                             "status":  "OK"
+                         },
+                         {
+                             "usb_device_name":  "USB Composite Device",
+                             "manufacturer":  "(Standard USB Host Controller)",
+                             "vendor_id":  "8087",
+                             "product_id":  "0AF1",
+                             "serial_number":  "05022016",
+                             "instance_id":  "USB\\VID_8087\u0026PID_0AF1\\05022016",
+                             "status":  "OK"
+                         },
+                         {
+                             "usb_device_name":  "USB Composite Device",
+                             "manufacturer":  "(Standard USB Host Controller)",
+                             "vendor_id":  "8087",
+                             "product_id":  "0AC9",
+                             "serial_number":  "05022016",
+                             "instance_id":  "USB\\VID_8087\u0026PID_0AC9\\05022016",
+                             "status":  "OK"
+                         }
+                     ],
+    "usb_events":  {
+
+                   },
+    "execution":  {
+                      "start_time":  "2026-07-04T11:39:32Z",
+                      "steps":  [
+                                    {
+                                        "name":  "asset",
+                                        "start_time":  "2026-07-04T11:39:32Z",
+                                        "end_time":  "2026-07-04T11:39:34Z",
+                                        "duration_ms":  2061,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "queueFlush",
+                                        "start_time":  "2026-07-04T11:39:34Z",
+                                        "end_time":  "2026-07-04T11:39:47Z",
+                                        "duration_ms":  12541,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "usbEvents",
+                                        "start_time":  "2026-07-04T11:39:47Z",
+                                        "end_time":  "2026-07-04T11:39:47Z",
+                                        "duration_ms":  66,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "disks",
+                                        "start_time":  "2026-07-04T11:39:47Z",
+                                        "end_time":  "2026-07-04T11:39:47Z",
+                                        "duration_ms":  406,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "health",
+                                        "start_time":  "2026-07-04T11:39:47Z",
+                                        "end_time":  "2026-07-04T11:39:48Z",
+                                        "duration_ms":  1250,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "eventErrors",
+                                        "start_time":  "2026-07-04T11:39:48Z",
+                                        "end_time":  "2026-07-04T11:39:49Z",
+                                        "duration_ms":  463,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "connectivity",
+                                        "start_time":  "2026-07-04T11:39:49Z",
+                                        "end_time":  "2026-07-04T11:39:49Z",
+                                        "duration_ms":  566,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "security",
+                                        "start_time":  "2026-07-04T11:39:49Z",
+                                        "end_time":  "2026-07-04T11:39:50Z",
+                                        "duration_ms":  266,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "updates",
+                                        "start_time":  "2026-07-04T11:39:50Z",
+                                        "end_time":  "2026-07-04T11:40:14Z",
+                                        "duration_ms":  24799,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "drivers",
+                                        "start_time":  "2026-07-04T11:40:14Z",
+                                        "end_time":  "2026-07-04T11:40:19Z",
+                                        "duration_ms":  4737,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "driverUpdateCheck",
+                                        "start_time":  "2026-07-04T11:40:19Z",
+                                        "end_time":  "2026-07-04T11:40:31Z",
+                                        "duration_ms":  11372,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    },
+                                    {
+                                        "name":  "usbSnapshot",
+                                        "start_time":  "2026-07-04T11:40:31Z",
+                                        "end_time":  "2026-07-04T11:40:35Z",
+                                        "duration_ms":  4691,
+                                        "status":  "success",
+                                        "error_details":  ""
+                                    }
+                                ]
+                  }
+}

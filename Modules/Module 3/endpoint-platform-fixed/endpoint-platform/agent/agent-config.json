@@ -1,0 +1,69 @@
+{
+  "//": "Endpoint Agent configuration. Edit before deployment. No secrets live here - the device token is generated at enrollment and stored encrypted in the state file.",
+
+  "server": {
+    "baseUrl": "https://endpoint-server.corp.local:8443",
+    "//baseUrl": "The central server's address. Use http:// for local testing, https:// in production. Must be reachable from every PC.",
+    "enrollPath": "/register",
+    "reportPath": "/report",
+    "//usbEventsPath": "USB events are now sent inside the /report payload; this key is kept only for offline-queue compatibility.",
+    "usbEventsPath": "/report",
+    "commandsPath": "/commands",
+    "commandResultPath": "/ack",
+    "timeoutSeconds": 60,
+    "maxRetries": 3,
+    "retryDelaySeconds": 5,
+    "//validateServerCertificate": "Keep true in production. Set false ONLY in a lab with a self-signed cert.",
+    "validateServerCertificate": true
+  },
+
+  "agent": {
+    "version": "1.0.0",
+    "//dataDir": "Where the agent keeps its encrypted state and logs. ProgramData is machine-wide and survives user logoff.",
+    "dataDir": "C:\\ProgramData\\EndpointAgent",
+    "logRetentionDays": 14
+  },
+
+  "collection": {
+    "//comment": "Toggle individual collectors on/off without code changes.",
+    "health": true,
+    "disks": true,
+    "eventErrors": true,
+    "connectivity": true,
+    "security": true,
+    "updates": true,
+    "drivers": true,
+    "driverUpdateCheck": true,
+    "asset": true,
+    "usb": true,
+    "eventErrorLookbackHours": 24,
+    "eventErrorMaxItems": 25
+  },
+
+  "connectivity": {
+    "//comment": "Targets used to verify internet/DNS/gateway. Pick hosts your org allows.",
+    "internetPingHost": "1.1.1.1",
+    "dnsTestName": "www.microsoft.com",
+    "pingTimeoutMs": 2000
+  },
+
+  "offlineQueue": {
+    "//comment": "When the server is unreachable, reports/USB batches are cached here and uploaded automatically on the next successful run.",
+    "enabled": true,
+    "maxItems": 500,
+    "maxAgeDays": 7
+  },
+
+  "commands": {
+    "//comment": "Master switch for executing approved actions pulled from the server. If false, the agent only reports and never changes the machine.",
+    "enabled": true,
+    "//allowed": "Whitelist of command types the agent will execute. Anything not in this list is rejected.",
+    "allowed": [
+      "temp_cleanup",
+      "usb_storage_disable",
+      "usb_storage_enable",
+      "driver_install",
+      "driver_rollback"
+    ]
+  }
+}
